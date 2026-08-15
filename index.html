@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Matías Zamudio — Mi cuaderno</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Kalam:wght@300;400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="spiral-bar" aria-hidden="true"></div>
+
+<div class="page-indicator" id="pageIndicator">Hoja <span id="pageNum">1</span>/5</div>
+
+<button class="nav-arrow nav-arrow--left" id="arrowLeft" aria-label="Página anterior">
+  <svg viewBox="0 0 90 60" xmlns="http://www.w3.org/2000/svg">
+    <path d="M75 8 C 40 8, 15 20, 12 30 C 9 40, 35 47, 78 50" />
+    <path d="M12 30 L 26 20 M12 30 L 24 40" />
+  </svg>
+</button>
+<button class="nav-arrow nav-arrow--right" id="arrowRight" aria-label="Página siguiente">
+  <svg viewBox="0 0 90 60" xmlns="http://www.w3.org/2000/svg">
+    <path d="M15 8 C 50 8, 75 20, 78 30 C 81 40, 55 47, 12 50" />
+    <path d="M78 30 L 64 20 M78 30 L 66 40" />
+  </svg>
+</button>
+
+<main class="notebook" id="notebook">
+  <div class="track" id="track">
+
+<!--Pàgina 1--> 
+    <section class="page page--cover" data-page="0">
+      <div class="paper-grid"></div>
+      <div class="margin-line"></div>
+
+      <svg class="doodle doodle--code" viewBox="0 0 60 40"><text x="0" y="30" font-family="Kalam" font-size="30" fill="var(--ink-blue)">{ }</text></svg>
+      <svg class="doodle doodle--laptop" viewBox="0 0 64 48" fill="none" stroke="var(--ink-purple)" stroke-width="2.5" stroke-linecap="round">
+        <rect x="10" y="6" width="44" height="28" rx="2"/><path d="M4 40 L60 40 L54 34 L10 34 Z"/><path d="M20 20 L26 14 M20 20 L26 26" stroke-width="2"/>
+      </svg>
+      <svg class="doodle doodle--bulb" viewBox="0 0 40 50" fill="none" stroke="var(--ink-amber)" stroke-width="2.3" stroke-linecap="round">
+        <path d="M20 4 C10 4 6 12 8 20 C9 25 13 27 14 32 L26 32 C27 27 31 25 32 20 C34 12 30 4 20 4 Z"/>
+        <path d="M14 36 L26 36 M15 40 L25 40 M17 44 L23 44"/>
+      </svg>
+      <svg class="doodle doodle--cursor" viewBox="0 0 30 34" fill="var(--ink-dark)"><path d="M3 2 L3 28 L10 21 L14 30 L18 28 L14 19 L23 19 Z"/></svg>
+      <span class="doodle doodle--math">∑ π √x</span>
+      <svg class="doodle doodle--pokeball" viewBox="0 0 40 40">
+        <circle cx="20" cy="20" r="17" fill="#fff" stroke="var(--ink-dark)" stroke-width="2.3"/>
+        <path d="M3 20 A17 17 0 0 1 37 20" fill="var(--accent-red)" stroke="var(--ink-dark)" stroke-width="2.3"/>
+        <line x1="3" y1="20" x2="37" y2="20" stroke="var(--ink-dark)" stroke-width="2.3"/>
+        <circle cx="20" cy="20" r="5.5" fill="#fff" stroke="var(--ink-dark)" stroke-width="2.3"/>
+      </svg>
+      <svg class="doodle doodle--arrow1" viewBox="0 0 70 50" fill="none" stroke="var(--ink-blue)" stroke-width="2.3" stroke-linecap="round"><path d="M5 10 C 30 5, 45 30, 60 38"/><path d="M60 38 L48 34 M60 38 L54 26"/></svg>
+
+      <div class="cover-photo-wrap">
+        <div class="tape tape--top"></div>
+        <div class="cover-photo"><img class="cover-photo" src="Imagenes/FotoPrincipal.jpeg" alt="Foto de Matías Zamudio"></div>
+      </div>
+
+      <h1 class="cover-name">MATÍAS ZAMUDIO</h1>
+      <p class="cover-subtitle">Estudiante de Ingeniería de Sistemas</p>
+
+      <div class="index-card">
+        <div class="pin" aria-hidden="true"></div>
+        <h2 class="index-title">📌 ÍNDICE</h2>
+        <ul class="index-list">
+          <li><button data-goto="1"><span class="idx-emoji">👤</span> Quién soy</button></li>
+          <li><button data-goto="2"><span class="idx-emoji">💻</span> Mis conocimientos</button></li>
+          <li><button data-goto="3"><span class="idx-emoji">🚀</span> Mis proyectos</button></li>
+          <li><button data-goto="4"><span class="idx-emoji">🌐</span> Mis redes</button></li>
+        </ul>
+      </div>
+    </section>
+
+<!-- Pàgina 2-->
+    <section class="page page--about" data-page="1">
+      <div class="paper-grid"></div>
+      <div class="margin-line"></div>
+
+      <svg class="doodle doodle--arrow2" viewBox="0 0 60 90" fill="none" stroke="var(--ink-purple)" stroke-width="2.3" stroke-linecap="round"><path d="M50 6 C 20 20, 10 50, 24 82"/><path d="M24 82 L14 72 M24 82 L30 70"/></svg>
+      <svg class="doodle doodle--star1" viewBox="0 0 40 40" fill="var(--ink-amber)"><path d="M20 2 L24 15 L38 15 L26 24 L30 38 L20 29 L10 38 L14 24 L2 15 L16 15 Z"/></svg>
+      <svg class="doodle doodle--brackets" viewBox="0 0 60 40"><text x="0" y="30" font-family="Kalam" font-size="26" fill="var(--ink-green)">&lt;/&gt;</text></svg>
+
+      <h1 class="page-title">¿QUIÉN SOY?<span class="title-underline"></span></h1>
+
+      <div class="about-layout">
+        <div class="about-photo-wrap">
+          <div class="tape tape--corner"></div>
+          <div class="cover-photo"><img class="cover-photo" src="Imagenes/FotoPrincipal.jpeg" alt="Foto de Matías Zamudio"></div>
+          <p class="photo-caption">Así es como me veo cuando no estoy programando y estoy con mi gato :P</p>
+        </div>
+
+        <div class="about-text">
+          <p>¡Hola! Soy Matías, estudiante de <span class="hl">Ingeniería de Sistemas</span>, apasionado por la <span class="hl">tecnología</span>, la <span class="hl">programación</span> y la creación de soluciones que realmente sirven.</p>
+          <p>Disfruto aprender cosas nuevas, trabajar en proyectos retadores y transformar ideas en código.</p>
+          <p>Siempre buscando mejorar y seguir creciendo. 🚀</p>
+        </div>
+      </div>
+
+      <div class="postit postit--yellow funfact">
+        <p><strong>Fun fact:</strong><br>Me gustan los videojuegos, el anime y Pokémon 🎮</p>
+      </div>
+
+      <svg class="doodle doodle--mug" viewBox="0 0 40 34" fill="none" stroke="var(--ink-dark)" stroke-width="2.2" stroke-linecap="round">
+        <rect x="4" y="8" width="24" height="22" rx="3"/><path d="M28 12 C36 12 36 24 28 24"/><path d="M8 4 C8 4 10 6 10 8 M14 4 C14 4 16 6 16 8 M20 4 C20 4 22 6 22 8"/>
+      </svg>
+    </section>
+
+<!-- Pàgina 3-->
+    <section class="page page--skills" data-page="2">
+      <div class="paper-grid"></div>
+      <div class="margin-line"></div>
+
+      <svg class="doodle doodle--cloud" viewBox="0 0 70 40" fill="none" stroke="var(--ink-blue)" stroke-width="2.2"><path d="M15 30 C4 30 4 16 16 16 C16 6 34 4 38 14 C50 12 54 26 44 30 Z"/></svg>
+      <svg class="doodle doodle--gear" viewBox="0 0 40 40" fill="none" stroke="var(--ink-purple)" stroke-width="2.2"><circle cx="20" cy="20" r="7"/><path d="M20 4 L20 9 M20 31 L20 36 M4 20 L9 20 M31 20 L36 20 M8 8 L11.5 11.5 M28.5 28.5 L32 32 M32 8 L28.5 11.5 M11.5 28.5 L8 32"/></svg>
+      <svg class="doodle doodle--star2" viewBox="0 0 30 30" fill="var(--accent-green)"><path d="M15 1 L18 11 L28 11 L20 18 L23 28 L15 21 L7 28 L10 18 L2 11 L12 11 Z"/></svg>
+
+      <h1 class="page-title">💻 MIS CONOCIMIENTOS<span class="title-underline title-underline--purple"></span></h1>
+
+      <div class="skills-grid">
+        <div class="skill-note skill-note--1">
+          <h3>DESARROLLO</h3>
+          <ul>
+            <li>Python</li>
+            <li>Streamlit</li>
+            <li>APIs REST</li>
+            <li>Web Scraping</li>
+            <li>Java</li>
+            <li>HTML/CSS</li>
+            <li>JavaScript</li>
+            <li>R </li>
+          </ul>
+        </div>
+        <div class="skill-note skill-note--2">
+          <h3>BASES DE DATOS Y ARCHIVOS</h3>
+          <ul>
+            <li>Google Sheets API</li>
+            <li>Excel / .xlsx</li>
+            <li>JSON</li>
+            <li>Archivos .txt</li>
+          </ul>
+        </div>
+        <div class="skill-note skill-note--3">
+          <h3>HERRAMIENTAS</h3>
+          <ul>
+            <li>Git</li>
+            <li>GitHub</li>
+            <li>Terminal / CLI</li>
+            <li>Sistemas operativos Linux (Ubuntu/Kali)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="postit postit--green skills-note">
+        <p>Siempre aprendiendo<br>algo nuevo cada día   </p>
+      </div>
+    </section>
+
+<!-- Pàgina 4-->
+    <section class="page page--projects" data-page="3">
+      <div class="paper-grid"></div>
+      <div class="margin-line"></div>
+
+      <h1 class="page-title page-title--center">🚀 MIS PROYECTOS<span class="title-underline title-underline--center"></span></h1>
+      <p class="projects-hint">Click en cada proyecto para saber más 👇</p>
+
+      <svg class="doodle doodle--dotted" viewBox="0 0 300 4"><line x1="0" y1="2" x2="300" y2="2" stroke="var(--ink-blue)" stroke-width="2.5" stroke-dasharray="1,10" stroke-linecap="round"/></svg>
+      <svg class="doodle doodle--star3" viewBox="0 0 30 30" fill="var(--accent-red)"><path d="M15 1 L18 11 L28 11 L20 18 L23 28 L15 21 L7 28 L10 18 L2 11 L12 11 Z"/></svg>
+      <svg class="doodle doodle--bolt" viewBox="0 0 24 40" fill="var(--ink-amber)"><path d="M14 0 L2 22 L11 22 L8 40 L22 16 L13 16 Z"/></svg>
+
+      <div class="projects-row">
+
+        <button class="postit postit--yellow project-note project-note--left" data-project="1">
+          <span class="project-num">1</span>
+          <svg class="project-icon" viewBox="0 0 40 40" fill="none" stroke="var(--ink-dark)" stroke-width="2.2" stroke-linecap="round">
+            <path d="M20 4 C10 10 8 20 12 28 C14 32 26 32 28 28 C32 20 30 10 20 4 Z"/><path d="M14 14 L10 18 L14 22 M26 14 L30 18 L26 22"/>
+          </svg>
+          <h3>El Chambeador Dragón</h3>
+        </button>
+
+        <button class="postit postit--green project-note project-note--right" data-project="2">
+          <span class="project-num">2</span>
+          <svg class="project-icon" viewBox="0 0 40 40" fill="none" stroke="var(--ink-dark)" stroke-width="2.2" stroke-linecap="round">
+            <rect x="6" y="6" width="28" height="22" rx="2"/><path d="M6 13 L34 13 M14 6 L14 28 M22 6 L22 28"/>
+          </svg>
+          <h3>Sistema de Registro de Asistencias UGEL</h3>
+        </button>
+
+        <button class="postit postit--pink project-note project-note--left" data-project="3">
+          <span class="project-num">3</span>
+          <svg class="project-icon" viewBox="0 0 40 40">
+            <circle cx="20" cy="20" r="15" fill="#fff" stroke="var(--ink-dark)" stroke-width="2.2"/>
+            <path d="M5 20 A15 15 0 0 1 35 20" fill="var(--accent-red)" stroke="var(--ink-dark)" stroke-width="2.2"/>
+            <line x1="5" y1="20" x2="35" y2="20" stroke="var(--ink-dark)" stroke-width="2.2"/>
+            <circle cx="20" cy="20" r="4.5" fill="#fff" stroke="var(--ink-dark)" stroke-width="2.2"/>
+          </svg>
+          <h3>Mejor Elección Pokémon</h3>
+        </button>
+
+      </div>
+    </section>
+
+<!-- Pàgina 5-->
+    <section class="page page--socials" data-page="4">
+      <div class="paper-grid"></div>
+      <div class="margin-line"></div>
+
+      <svg class="doodle doodle--star4" viewBox="0 0 30 30" fill="var(--ink-purple)"><path d="M15 1 L18 11 L28 11 L20 18 L23 28 L15 21 L7 28 L10 18 L2 11 L12 11 Z"/></svg>
+      <svg class="doodle doodle--arrow3" viewBox="0 0 70 50" fill="none" stroke="var(--ink-green)" stroke-width="2.3" stroke-linecap="round"><path d="M5 40 C 25 45, 45 15, 62 8"/><path d="M62 8 L50 10 M62 8 L58 20"/></svg>
+
+      <h1 class="page-title">🌐 MIS REDES<span class="title-underline"></span></h1>
+
+      <div class="socials-grid">
+        <a class="postit postit--blue social-note" href="https://github.com/MaViZaG2" target="_blank" rel="noopener">
+          <svg viewBox="0 0 40 40" fill="none" stroke="var(--ink-dark)" stroke-width="2.2" stroke-linecap="round"><rect x="6" y="10" width="28" height="18" rx="2"/><path d="M11 34 L15 28 M29 34 L25 28" /><path d="M14 16 L11 19 L14 22 M26 16 L29 19 L26 22"/></svg>
+          <h3>GitHub</h3>
+          <p>@mavizag_uchiha</p>
+        </a>
+        <a class="postit postit--indigo social-note" href="https://www.linkedin.com/in/matiaszamudio?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener">
+          <svg viewBox="0 0 40 40" fill="none" stroke="var(--ink-dark)" stroke-width="2.2" stroke-linecap="round"><circle cx="20" cy="14" r="6"/><path d="M8 34 C8 24 32 24 32 34"/></svg>
+          <h3>LinkedIn</h3>
+          <p>Matías Zamudio</p>
+        </a>
+        <a class="postit postit--pink social-note" href="https://www.instagram.com/mavizag2?igsh=MWQyaXhpNDA4d3IxMg==" target="_blank" rel="noopener">
+          <svg viewBox="0 0 40 40" fill="none" stroke="var(--ink-dark)" stroke-width="2.2" stroke-linecap="round"><rect x="6" y="6" width="28" height="22" rx="4"/><circle cx="20" cy="17" r="6"/><circle cx="27" cy="11" r="1.4" fill="var(--ink-dark)"/></svg>
+          <h3>Instagram</h3>
+          <p>@mavizag2</p>
+        </a>
+        <a class="postit postit--yellow social-note" href="mailto:matiasvzg09@gmail.com">
+          <svg viewBox="0 0 40 40" fill="none" stroke="var(--ink-dark)" stroke-width="2.2" stroke-linecap="round"><rect x="4" y="10" width="32" height="20" rx="2"/><path d="M4 12 L20 24 L36 12"/></svg>
+          <h3>Email</h3>
+          <p>matiasvzg09@<br>gmail.com</p>
+        </a>
+      </div>
+
+      <p class="last-page-note">— fin del cuaderno, gracias por pasar por aquí </p>
+    </section>
+
+  </div>
+</main>
+
+
+
+<div class="project-modal" id="projectModal">
+  <div class="project-modal__backdrop" id="modalBackdrop"></div>
+  <div class="project-modal__paper" id="modalPaper">
+    <button class="project-modal__close" id="modalClose" aria-label="Cerrar">✕</button>
+    <div class="project-modal__content" id="modalContent"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
